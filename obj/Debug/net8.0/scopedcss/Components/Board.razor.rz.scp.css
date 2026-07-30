@@ -1,0 +1,176 @@
+/* Component-scoped CSS for ConnectFour board */
+
+div[b-2hsj6j6moh] {
+  position: relative;
+}
+
+nav[b-2hsj6j6moh] {
+  top: 4em;
+  width: 30em;
+  display: inline-flex;
+  flex-direction: row;
+  margin-left: 10px;
+  margin-bottom: .5rem;
+}
+
+nav span[b-2hsj6j6moh] {
+  width: 4em;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: inline-block;
+  border-radius: 4px;
+  user-select: none;
+}
+
+nav span:focus[b-2hsj6j6moh] {
+  outline: 3px solid #00aaff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px rgba(0, 170, 255, 0.25);
+}
+
+article[b-2hsj6j6moh] {
+  margin-left: 10px;
+  margin-bottom: .5rem;
+}
+
+article div[b-2hsj6j6moh] {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+article button[b-2hsj6j6moh] {
+  margin-left: .5rem;
+}
+
+article .alert-danger[b-2hsj6j6moh] {
+  color: #a94442;
+  background: #f2dede;
+  border: 1px solid #ebccd1;
+  padding: .5rem;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+article .alert-info[b-2hsj6j6moh] {
+  color: #31708f;
+  background: #d9edf7;
+  border: 1px solid #bce8f1;
+  padding: .5rem;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+/* Use .board for the Connect Four grid */
+.board[b-2hsj6j6moh] {
+  margin-top: 1em;
+  width: 30em;
+  height: 24em;
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--board-bg);
+  padding: 9px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  position: relative;
+}
+
+.board .container[b-2hsj6j6moh] {
+  width: 4em;
+  height: 4em;
+  margin: 0;
+  padding: 4px;
+  overflow: hidden;
+  background-color: transparent;
+  position: relative;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.board .container span[b-2hsj6j6moh] {
+  width: 3.5em;
+  height: 3.5em;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 0 3em var(--board-bg);
+  left: 0;
+  position: absolute;
+  display: block;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.board .player1[b-2hsj6j6moh],
+.board .player2[b-2hsj6j6moh] {
+  width: 3.5em;
+  height: 3.5em;
+  border-radius: 50%;
+  left: 0;
+  top: 0;
+  position: absolute;
+  display: block;
+}
+
+.board .player1[b-2hsj6j6moh] { background-color: var(--player1); box-shadow: 0 0 0 4px var(--player1); }
+.board .player2[b-2hsj6j6moh] { background-color: var(--player2); box-shadow: 0 0 0 4px var(--player2); }
+
+.board .col0[b-2hsj6j6moh] { left: calc(0em + 9px); }
+.board .col1[b-2hsj6j6moh] { left: calc(4em + 9px); }
+.board .col2[b-2hsj6j6moh] { left: calc(8em + 9px); }
+.board .col3[b-2hsj6j6moh] { left: calc(12em + 9px); }
+.board .col4[b-2hsj6j6moh] { left: calc(16em + 9px); }
+.board .col5[b-2hsj6j6moh] { left: calc(20em + 9px); }
+.board .col6[b-2hsj6j6moh] { left: calc(24em + 9px); }
+
+.board .drop1[b-2hsj6j6moh] { animation-duration: 1s; animation-name: drop1-b-2hsj6j6moh; }
+.board .drop2[b-2hsj6j6moh] { animation-duration: 1.5s; animation-name: drop2-b-2hsj6j6moh; }
+.board .drop3[b-2hsj6j6moh] { animation-duration: 1.6s; animation-name: drop3-b-2hsj6j6moh; }
+.board .drop4[b-2hsj6j6moh] { animation-duration: 1.7s; animation-name: drop4-b-2hsj6j6moh; }
+.board .drop5[b-2hsj6j6moh] { animation-duration: 1.8s; animation-name: drop5-b-2hsj6j6moh; }
+.board .drop6[b-2hsj6j6moh] { animation-duration: 1.9s; animation-name: drop6-b-2hsj6j6moh; }
+
+@keyframes drop1-b-2hsj6j6moh {
+  80% { transform: translateY(.4em); }
+  95% { transform: translateY(.8em); }
+  99% { transform: translateY(1em); }
+  100% { transform: translateY(1.27em); }
+}
+
+@keyframes drop2-b-2hsj6j6moh {
+  80% { transform: translateY(3.8em); }
+  95% { transform: translateY(4.6em); }
+  99% { transform: translateY(4.9em); }
+  100% { transform: translateY(5.27em); }
+}
+
+@keyframes drop3-b-2hsj6j6moh {
+  80% { transform: translateY(7.8em); }
+  95% { transform: translateY(8.6em); }
+  99% { transform: translateY(8.9em); }
+  100% { transform: translateY(9.27em); }
+}
+
+@keyframes drop4-b-2hsj6j6moh {
+  80% { transform: translateY(11.8em); }
+  95% { transform: translateY(12.6em); }
+  99% { transform: translateY(12.9em); }
+  100% { transform: translateY(13.27em); }
+}
+
+@keyframes drop5-b-2hsj6j6moh {
+  80% { transform: translateY(15.8em); }
+  95% { transform: translateY(16.6em); }
+  99% { transform: translateY(16.9em); }
+  100% { transform: translateY(17.27em); }
+}
+
+@keyframes drop6-b-2hsj6j6moh {
+  80% { transform: translateY(19.8em); }
+  95% { transform: translateY(20.6em); }
+  99% { transform: translateY(20.9em); }
+  100% { transform: translateY(21.27em); }
+}
